@@ -99,6 +99,7 @@ extern uint64 sys_open(void);
 extern uint64 sys_write(void);
 extern uint64 sys_mknod(void);
 extern uint64 sys_unlink(void);
+extern uint64 sys_rename(void);
 extern uint64 sys_link(void);
 extern uint64 sys_mkdir(void);
 extern uint64 sys_close(void);
